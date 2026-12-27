@@ -25,11 +25,11 @@
    licence client : ce fichier est publié avec le site.
    ============================================================================ */
 window.DALILPHONE_CONFIG = {
-  version: "1.8.3",
-  versionCode: 12,
-  apkFile: "Dalilphone-v1.8.3-release.apk",
-  apkSha256: "CFD31F75DAB48FE56DCB04C3F1161D6377E645C9248D72F6BE3E39FC128C6AA2",
-  apkSize: "7,88 Mo",
+  version: "1.8.4",
+  versionCode: 13,
+  apkFile: "Dalilphone-v1.8.4-release.apk",
+  apkSha256: "DF0A459B5D5691AD3DB47C951DAED55F2BD775F2540368F431D18D310448A09E",
+  apkSize: "9,79 Mo",
   minAndroidFr: "Android 6.0 (API 23) ou plus récent",
   minAndroidAr: "أندرويد 6.0 (API 23) أو أحدث",
 
