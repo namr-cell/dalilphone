@@ -17,17 +17,17 @@
   })();
 
   var TITLES = {
-    fr: "Politique de confidentialité — Dalilphone Android 1.8.4 | NAMR-Tech",
-    ar: "سياسة الخصوصية — Dalilphone أندرويد 1.8.4 | NAMR-Tech"
+    fr: "Politique de confidentialité — Dalilphone Android 1.8.5 | NAMR-Tech",
+    ar: "سياسة الخصوصية — Dalilphone أندرويد 1.8.5 | NAMR-Tech"
   };
 
   var SEO = {
     fr: {
-      title: "Politique de confidentialité — Dalilphone Android 1.8.4 | NAMR-Tech",
+      title: "Politique de confidentialité — Dalilphone Android 1.8.5 | NAMR-Tech",
       desc: "Données locales uniquement, licence hors ligne, publicités locales sans suivi, aucune mesure d’audience. Droits des personnes concernées (loi n° 18-07)."
     },
     ar: {
-      title: "سياسة الخصوصية — Dalilphone أندرويد 1.8.4 | NAMR-Tech",
+      title: "سياسة الخصوصية — Dalilphone أندرويد 1.8.5 | NAMR-Tech",
       desc: "بيانات محلية فقط، رخصة دون إنترنت، إعلانات محلية بدون تتبع، وبدون قياس جمهور. حقوق الأشخاص المعنيين (القانون 18-07)."
     }
   };

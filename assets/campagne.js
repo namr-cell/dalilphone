@@ -176,8 +176,8 @@
       "footer.rights": "© {year} NAMR-Tech — Tous droits réservés",
 
       "wa.default": "Bonjour NAMR-Tech, je souhaite acheter Dalilphone pour Android (licence 1 appareil).",
-      "wa.single": "Bonjour NAMR-Tech, je veux la licence Dalilphone 1 appareil (version 1.8.4).",
-      "wa.pack": "Bonjour NAMR-Tech, je veux le pack Dalilphone 3 appareils (version 1.8.4).",
+      "wa.single": "Bonjour NAMR-Tech, je veux la licence Dalilphone 1 appareil (version 1.8.5).",
+      "wa.pack": "Bonjour NAMR-Tech, je veux le pack Dalilphone 3 appareils (version 1.8.5).",
       "wa.updates": "Bonjour NAMR-Tech, je veux l’option mises à jour + support pour Dalilphone.",
       "wa.install": "Bonjour NAMR-Tech, je souhaite une installation + prise en main de Dalilphone.",
       "wa.source": "Source : {source}.",
@@ -351,8 +351,8 @@
       "footer.rights": "© {year} NAMR-Tech — جميع الحقوق محفوظة",
 
       "wa.default": "مرحباً NAMR-Tech، أريد شراء Dalilphone لأندرويد (رخصة جهاز واحد).",
-      "wa.single": "مرحباً NAMR-Tech، أريد رخصة Dalilphone لجهاز واحد (الإصدار 1.8.4).",
-      "wa.pack": "مرحباً NAMR-Tech، أريد حزمة Dalilphone لـ3 أجهزة (الإصدار 1.8.4).",
+      "wa.single": "مرحباً NAMR-Tech، أريد رخصة Dalilphone لجهاز واحد (الإصدار 1.8.5).",
+      "wa.pack": "مرحباً NAMR-Tech، أريد حزمة Dalilphone لـ3 أجهزة (الإصدار 1.8.5).",
       "wa.updates": "مرحباً NAMR-Tech، أريد خيار التحديثات + الدعم لتطبيق Dalilphone.",
       "wa.install": "مرحباً NAMR-Tech، أريد خدمة التركيب والتدريب على استعمال Dalilphone.",
       "wa.source": "المصدر: {source}.",
@@ -413,7 +413,7 @@
   function globalVars() {
     var min = cfgRaw("minAndroid");
     return {
-      version: String(C.version || "1.8.4"),
+      version: String(C.version || "1.8.5"),
       size: String(C.apkSize || "").trim(),
       minAndroid: min || (lang === "ar" ? "أندرويد 6.0 (API 23) أو أحدث" : "Android 6.0 (API 23) ou plus récent"),
       year: String(new Date().getFullYear())
@@ -543,7 +543,7 @@
   }
 
   function applyConfig() {
-    var version = String(C.version || "1.8.4");
+    var version = String(C.version || "1.8.5");
     var apkFile = String(C.apkFile || ("Dalilphone-v" + version + "-release.apk"));
     var sha = String(C.apkSha256 || "").trim().toUpperCase();
 

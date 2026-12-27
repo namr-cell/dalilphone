@@ -368,7 +368,7 @@
 
   function globalVars() {
     return {
-      version: String(C.version || "1.8.4"),
+      version: String(C.version || "1.8.5"),
       size: String(C.apkSize || "").trim(),
       carrier: carrierName(),
       coverage: coverageText(),
@@ -464,7 +464,7 @@
   }
 
   function applyConfig() {
-    var version = String(C.version || "1.8.4");
+    var version = String(C.version || "1.8.5");
     var apkFile = String(C.apkFile || ("Dalilphone-v" + version + "-release.apk"));
 
     $$(".js-apk").forEach(function (link) {
