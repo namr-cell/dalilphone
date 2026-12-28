@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://namr-cell.github.io/alilphone/sitemap.xml
+Sitemap: https://namr-cell.github.io/dalilphone/sitemap.xml
